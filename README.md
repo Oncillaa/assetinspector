@@ -1,10 +1,11 @@
+![AssetInspector — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 # AssetInspector
 
 **[Open the app online →](https://oncillaa.github.io/apps/assetinspector/)** · [Downloads](https://github.com/Oncillaa/assetinspector/releases) · [All 15 portable tools](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
 [Русский README](README.ru.md) · [MIT license](LICENSE)
 
-![AssetInspector — Know every asset](assets/cover.svg)
 
 **A local image catalogue and texture/UI asset inspector for game developers and designers.** Select PNG, JPEG or WebP files from your device; inspect actual decoded pixels, tag and filter the library, then export a technical report or a visual contact sheet. No uploads, installation dependencies or server-side processing.
 

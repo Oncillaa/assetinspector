@@ -1,10 +1,11 @@
+![AssetInspector — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 # AssetInspector
 
 **[Открыть приложение онлайн →](https://oncillaa.github.io/apps/assetinspector/)** · [Скачать](https://github.com/Oncillaa/assetinspector/releases) · [Все 15 без установки](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
 [English README](README.md) · [Лицензия MIT](LICENSE)
 
-![AssetInspector — каталог ассетов](assets/cover.svg)
 
 Локальный инструмент для проверки графики в играх, интерфейсах и дизайн-проектах. Открой пачку PNG, JPEG или WebP, проверь реальные размеры и альфа-канал, расставь теги, сохрани технический отчёт или визуальный каталог.
 
