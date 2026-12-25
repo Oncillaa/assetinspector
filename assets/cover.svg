@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title description">
+ <title id="title">AssetInspector by Oncilla Lab</title>
+ <desc id="description">Midnight graphite and blue catalogue banner with three original geometric assets and dimensional inspection markers.</desc>
+ <defs>
+   <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#1b2b41" stroke-width="1"/></pattern>
+   <pattern id="check" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="#192b3f"/><path d="M0 0H15V15H0Z M15 15H30V30H15Z" fill="#263951"/></pattern>
+ </defs>
+ <rect width="1280" height="420" rx="14" fill="#0d111a"/>
+ <rect x="1" y="1" width="1278" height="418" rx="14" stroke="#324960" stroke-width="2" fill="none"/>
+ <path d="M660 1H1263Q1279 1 1279 17V403Q1279 419 1263 419H610Z" fill="url(#grid)"/>
+ <path d="M660 1 610 419" stroke="#2e435e" fill="none"/>
+ <g transform="translate(60 62)">
+   <rect width="50" height="50" rx="9" fill="#192638" stroke="#7199c9"/>
+   <path d="M11 19V11H19M31 11h8v8m0 12v8h-8m-12 0h-8v-8" stroke="#acd4ff" stroke-width="2" fill="none"/>
+   <path d="M20 20h10v10H20z" fill="#98c5ef"/>
+ </g>
+ <text x="128" y="82" fill="#c6d9f2" font-family="monospace" font-size="16" letter-spacing="3">ONCILLA LAB / 02</text>
+ <text x="128" y="106" fill="#819ab7" font-family="monospace" font-size="12" letter-spacing="2">LOCAL ASSET TOOLS</text>
+ <text x="60" y="201" fill="#eef5fc" font-family="system-ui,sans-serif" font-weight="800" font-size="62" letter-spacing="-3">AssetInspector</text>
+ <text x="60" y="272" fill="#9fcaff" font-family="system-ui,sans-serif" font-weight="800" font-size="52" letter-spacing="-2.6">Know every asset.</text>
+ <path d="M62 348H502" stroke="#385271"/>
+ <text x="62" y="373" fill="#9eb3cd" font-family="monospace" font-size="14" letter-spacing="2">ALPHA / GEOMETRY / CATALOGUE</text>
+ <g transform="translate(700 70)">
+   <rect width="520" height="280" rx="8" fill="#152237" stroke="#3d5877"/>
+   <path d="M0 42H520 M0 122H520 M0 202H520" stroke="#30455e"/>
+   <text x="20" y="26" fill="#a0bddc" font-family="monospace" font-size="12" letter-spacing="2">ASSET VALIDATION / 03 FILES</text>
+   <g font-family="monospace" font-size="15" font-weight="600" fill="#d9eaff">
+     <rect x="15" y="52" width="60" height="60" rx="3" fill="url(#check)" stroke="#4d698c"/>
+     <rect x="21" y="69" width="48" height="27" rx="3" fill="#243f5b" stroke="#91bdef"/>
+     <path d="M26 75H50M26 80H42M27 86h12m4 0h17" stroke="#92b9e2"/>
+     <text x="88" y="77">Dock_panel.png</text><text x="310" y="77" fill="#94b7df">512×256</text><text x="437" y="77" fill="#adcdf1">POT</text>
+     <text x="88" y="98" fill="#87a0be" font-size="12">PARTIAL ALPHA</text>
+     <rect x="15" y="132" width="60" height="60" rx="3" fill="url(#check)" stroke="#6b8eb2"/>
+     <path d="M28 145h34v34H28z" fill="#4a78b2"/><path d="M34 151h22v22H34z" fill="#1e3c62"/><path d="M42 154h6v16h-6zM37 159h16v6H37z" fill="#a6d8ff"/>
+     <text x="88" y="157">Signal_badge.png</text><text x="310" y="157" fill="#94b7df">96×96</text><text x="437" y="157" fill="#e1c4a0">NPOT</text>
+     <text x="88" y="178" fill="#87a0be" font-size="12">BINARY ALPHA</text>
+     <rect x="15" y="212" width="60" height="60" rx="3" fill="url(#check)" stroke="#4d698c"/>
+     <path d="M44 219v17m0 13v17m-23-23h17m13 0h17" stroke="#93b9ec" stroke-width="4"/><path d="M42 240h4v4h-4z" fill="#e0f2ff"/>
+     <text x="88" y="237">Crosshair_32.png</text><text x="310" y="237" fill="#94b7df">32×32</text><text x="437" y="237" fill="#adcdf1">POT</text>
+     <text x="88" y="258" fill="#87a0be" font-size="12">BINARY ALPHA</text>
+   </g>
+ </g>
+</svg>
