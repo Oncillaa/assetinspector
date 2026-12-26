@@ -4,7 +4,7 @@ const port=Number(process.env.PORT??8791);
 if(!Number.isSafeInteger(port)||port<0||port>65535)throw RangeError('Invalid PORT.');
 const base=process.env.BASE_PATH??'/';
 if(!/^\/(?:[a-zA-Z0-9_-]+\/)*$/.test(base))throw Error('BASE_PATH must start and end with /.');
-const assets=new Map([['index.html','text/html; charset=utf-8'],['style.css','text/css; charset=utf-8'],
+const assets=new Map([['index.html','text/html; charset=utf-8'],['style.css','text/css; charset=utf-8'],['assets/rainline-hero.jpg','image/jpeg; charset=utf-8'],['assets/rainline-loop.webp','image/webp; charset=utf-8'],
  ...['app.mjs','core.mjs','png.mjs','limits.mjs','demo.mjs','i18n.mjs'].map(n=>[n,'text/javascript; charset=utf-8']),
  ['assets/icon.svg','image/svg+xml'],['manifest.webmanifest','application/manifest+json'],['sw.js','text/javascript; charset=utf-8'],['assets/install-192.png','image/png'],['assets/install-512.png','image/png']]);
 const server=http.createServer(async(req,res)=>{

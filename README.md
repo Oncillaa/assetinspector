@@ -1,4 +1,4 @@
-![AssetInspector — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![AssetInspector · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 # AssetInspector
 
